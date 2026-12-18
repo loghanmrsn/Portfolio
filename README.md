@@ -19,7 +19,7 @@ HTML · CSS · JavaScript &nbsp; / &nbsp; Français & English &nbsp; / &nbsp; Gi
 
 ## Derrière l’écran
 
-Moi, c’est **Loghan, 17 ans**. À l’écran, c’est **its lizhy**.
+Moi, c’est **Loghan, 17 ans**.
 Étudiant en informatique, j’apprends en créant des logiciels, des expériences web et des projets autour des systèmes et de la cybersécurité.
 
 Ce dépôt contient le code du portfolio, conçu sans framework, sans dépendance externe et sans étape de compilation.
